@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# Tooling artifacts
+.langgraph_api/
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage/
+*.log
+
+# OS files
+.DS_Store

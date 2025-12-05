@@ -1,0 +1,7 @@
+{
+  "dependencies": ["./"],
+  "graphs": {
+    "report_agent": "./fundamental_analyst.py:report_agent"
+  },
+  "env": "./.env"
+}
