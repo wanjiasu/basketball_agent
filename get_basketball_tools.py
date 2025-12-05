@@ -431,7 +431,7 @@ def get_h2h(home_id, away_id, season=None, timezone="UTC"):
     Args:
         home_id (int): 主队（分析视角中的“主”方）球队id。
         away_id (int): 客队（分析视角中的“客”方）球队id。
-        season (str): 赛季，例如 "2024-2025"，可选；不传则返回所有赛季的交手。
+        season (str): 赛季，例如 "2024-2025"，"2025-2026", 可选；不传则返回所有赛季的交手。
         timezone (str): 时区，默认 "UTC"。
 
     Returns:

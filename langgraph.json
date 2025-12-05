@@ -1,7 +1,8 @@
 {
   "dependencies": ["./"],
   "graphs": {
-    "report_agent": "./fundamental_analyst.py:report_agent"
+    "report_agent": "./fundamental_analyst.py:report_agent",
+    "query_agent": "./fundamental_queryer.py:query_agent"
   },
   "env": "./.env"
 }
