@@ -2,7 +2,9 @@
   "dependencies": ["./"],
   "graphs": {
     "report_agent": "./fundamental_analyst.py:report_agent",
-    "query_agent": "./fundamental_queryer.py:query_agent"
+    "query_agent": "./fundamental_queryer.py:query_agent",
+    "query_id_agent": "./query_game_id.py:query_id_agent",
+    "supervisor_agent": "./supervisor.py:supervisor"
   },
   "env": "./.env"
 }

@@ -68,6 +68,6 @@ query_agent = create_react_agent(
     llm,
     tools,
     prompt=prompt,
-    name="report_agent",
+    name="fundamental_query_agent",
     state_schema=ReportAgentState,
 )
